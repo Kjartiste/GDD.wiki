@@ -1,4 +1,4 @@
-$nom : Générateur de Démon
+* $nom : Générateur de Démon
 $auteur : Kjartiste
 $description : Génère le rang, le domaine et la description d'un Démon
 $montant : 10
